@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#b7c8e1",
+                    "secondary-fixed-dim": "#c0c7d0",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#434655",
+                    "surface-variant": "#e0e3e5",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#0053db",
+                    "tertiary-fixed": "#d3e4fe",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "tertiary-container": "#5e6e85",
+                    "surface-container-low": "#f2f4f6",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "outline-variant": "#c3c6d7",
+                    "primary": "#004ac6",
+                    "on-error": "#ffffff",
+                    "surface": "#f7f9fb",
+                    "on-tertiary-container": "#e9f0ff",
+                    "on-tertiary-fixed-variant": "#38485d",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#00174b",
+                    "inverse-on-surface": "#eff1f3",
+                    "inverse-surface": "#2d3133",
+                    "background": "#f7f9fb",
+                    "outline": "#737686",
+                    "on-secondary-fixed-variant": "#40484f",
+                    "on-secondary-container": "#5e656d",
+                    "inverse-primary": "#b4c5ff",
+                    "surface-container-high": "#e6e8ea",
+                    "tertiary": "#46566c",
+                    "secondary-container": "#dce3ec",
+                    "surface-bright": "#f7f9fb",
+                    "on-secondary-fixed": "#151c23",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-surface": "#191c1e",
+                    "primary-fixed": "#dbe1ff",
+                    "secondary": "#585f67",
+                    "on-primary-container": "#eeefff",
+                    "on-tertiary-fixed": "#0b1c30",
+                    "error-container": "#ffdad6",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "secondary-fixed": "#dce3ec",
+                    "primary-container": "#2563eb",
+                    "surface-container": "#eceef0",
+                    "on-background": "#191c1e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "0.25rem",
+                    "gutter": "1rem",
+                    "lg": "1.5rem",
+                    "md": "1rem",
+                    "sm": "0.5rem",
+                    "unit": "4px",
+                    "xl": "2.5rem",
+                    "margin": "2rem"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-md": ["12px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "label-sm": ["11px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-sm": ["18px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .checkbox-custom:checked { background-color: #004ac6; border-color: #004ac6; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Professional man with kind expression in studio lighting, clean minimalist portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQJRGg2-80G32KCgYOlu4m3Wkemp1iJpyskdahy7xaDsEkuWF19padaAqhE4LZMJiMUkIG2WM3Tspy8CeaORuqyXgz5qe5aIuSJNic5MwR3zIm5BnS9vWKug7dRiEXLEb0xdV3rLkul9Qam9wcUXzR95b90puQRYNAbdcb3hOhenlTgL_LCsHbIkM76WsakgDh-FXp1Jk32ZPQJ54b8z9WLRtBdg4CKpQrwxtSxDTJe7reaRPqlEbv7a1ssrVhLxfngBJIo0qG8rw"/>
+</div>
+<span class="font-['Inter'] font-semibold text-lg tracking-tight text-on-surface">ניהול משימות</span>
+</div>
+<button class="text-blue-600 dark:text-blue-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors p-2 rounded-lg active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 px-margin max-w-4xl mx-auto">
+<!-- Header Section -->
+<div class="mb-xl">
+<h1 class="font-headline-lg text-headline-lg mb-sm">רשימת מטלות</h1>
+<p class="font-body-md text-body-md text-outline">הישאר ממוקד ונהל את הזמן שלך ביעילות.</p>
+</div>
+<!-- Category Bento Tabs -->
+<div class="grid grid-cols-3 gap-md mb-xl">
+<div class="bg-white border border-outline-variant p-md rounded-xl flex flex-col gap-2 hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="work">work</span>
+<span class="font-label-md text-label-md text-on-surface">עבודה</span>
+<span class="font-label-sm text-label-sm text-outline">12 משימות</span>
+</div>
+<div class="bg-white border border-outline-variant p-md rounded-xl flex flex-col gap-2 hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-secondary group-hover:scale-110 transition-transform" data-icon="person">person</span>
+<span class="font-label-md text-label-md text-on-surface">אישי</span>
+<span class="font-label-sm text-label-sm text-outline">5 משימות</span>
+</div>
+<div class="bg-white border border-outline-variant p-md rounded-xl flex flex-col gap-2 hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-error group-hover:scale-110 transition-transform" data-icon="priority_high">priority_high</span>
+<span class="font-label-md text-label-md text-on-surface">דחוף</span>
+<span class="font-label-sm text-label-sm text-outline">3 משימות</span>
+</div>
+</div>
+<!-- Task List Section -->
+<div class="space-y-xl">
+<!-- Urgent Section -->
+<section>
+<div class="flex items-center justify-between mb-md sticky top-16 bg-background/80 backdrop-blur-md py-2 z-10">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">דחוף</h2>
+<span class="bg-error-container text-on-error-container px-3 py-1 rounded-full font-label-sm text-label-sm">3 נותרו</span>
+</div>
+<div class="space-y-sm">
+<!-- Task Card -->
+<div class="bg-white border border-outline-variant rounded-lg p-md flex items-center gap-md group hover:border-primary transition-all duration-200">
+<div class="w-1.5 h-12 bg-error rounded-full shrink-0"></div>
+<input class="w-6 h-6 rounded-full border-2 border-outline-variant text-primary focus:ring-primary cursor-pointer transition-all" type="checkbox"/>
+<div class="flex-grow">
+<h3 class="font-body-lg text-body-lg text-on-surface font-semibold">סיום מצגת רבעונית</h3>
+<p class="font-label-sm text-label-sm text-outline">מיועד להיום, 16:00</p>
+</div>
+<button class="opacity-0 group-hover:opacity-100 p-2 text-outline hover:text-error transition-opacity">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+<div class="bg-white border border-outline-variant rounded-lg p-md flex items-center gap-md group hover:border-primary transition-all duration-200">
+<div class="w-1.5 h-12 bg-error rounded-full shrink-0"></div>
+<input class="w-6 h-6 rounded-full border-2 border-outline-variant text-primary focus:ring-primary cursor-pointer transition-all" type="checkbox"/>
+<div class="flex-grow">
+<h3 class="font-body-lg text-body-lg text-on-surface font-semibold">תשלום חשבון חשמל</h3>
+<p class="font-label-sm text-label-sm text-outline">אחרון להיום</p>
+</div>
+<button class="opacity-0 group-hover:opacity-100 p-2 text-outline hover:text-error transition-opacity">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Work Section -->
+<section>
+<div class="flex items-center justify-between mb-md sticky top-16 bg-background/80 backdrop-blur-md py-2 z-10">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">עבודה</h2>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm">12 נותרו</span>
+</div>
+<div class="space-y-sm">
+<div class="bg-white border border-outline-variant rounded-lg p-md flex items-center gap-md group hover:border-primary transition-all duration-200">
+<div class="w-1.5 h-12 bg-primary rounded-full shrink-0"></div>
+<input class="w-6 h-6 rounded-full border-2 border-outline-variant text-primary focus:ring-primary cursor-pointer transition-all" type="checkbox"/>
+<div class="flex-grow">
+<h3 class="font-body-lg text-body-lg text-on-surface font-semibold">שיחת עדכון צוות</h3>
+<p class="font-label-sm text-label-sm text-outline">מחר, 09:30</p>
+</div>
+<button class="opacity-0 group-hover:opacity-100 p-2 text-outline hover:text-error transition-opacity">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+<div class="bg-white border border-outline-variant rounded-lg p-md flex items-center gap-md group hover:border-primary transition-all duration-200">
+<div class="w-1.5 h-12 bg-primary rounded-full shrink-0"></div>
+<input checked="" class="w-6 h-6 rounded-full border-2 border-outline-variant text-primary focus:ring-primary cursor-pointer transition-all" type="checkbox"/>
+<div class="flex-grow">
+<h3 class="font-body-lg text-body-lg text-outline line-through">שליחת מייל סקירה</h3>
+<p class="font-label-sm text-label-sm text-outline-variant">הושלם ב-08:45</p>
+</div>
+<button class="opacity-0 group-hover:opacity-100 p-2 text-outline hover:text-error transition-opacity">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- FAB (Contextual for Dashboard/Task screens) -->
+<button class="fixed bottom-24 left-6 w-14 h-14 bg-primary text-on-primary rounded-2xl shadow-lg flex items-center justify-center hover:bg-surface-tint active:scale-90 transition-all duration-200 z-40">
+<span class="material-symbols-outlined text-3xl" data-icon="add" style="font-variation-settings: 'FILL' 0, 'wght' 600;">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 h-20 pb-safe bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 transition-colors">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] text-[11px] font-medium">דשבורד</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_view_week">calendar_view_week</span>
+<span class="font-['Inter'] text-[11px] font-medium">שבועי</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-600 dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20 rounded-xl px-3 py-1 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="checklist" style="font-variation-settings: 'FILL' 1;">checklist</span>
+<span class="font-['Inter'] text-[11px] font-medium">משימות</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="font-['Inter'] text-[11px] font-medium">הוספה</span>
+</a>
+</nav>
+</body></html>
